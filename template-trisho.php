@@ -235,6 +235,7 @@
                 </div>
                 <div class="price-new">৳ ১৯০ <span>/ প্যাকেট</span></div>
             </div>
+            <?php the_content(); ?>
             <a href="#" class="btn-primary" style="font-size:1.1rem;padding:17px 44px;">🛒 এখনই অর্ডার করুন</a>
             <span class="secure-note">নিরাপদ পেমেন্ট • ১৫ দিনের গ্যারান্টি • দ্রুত ডেলিভারি</span>
         </div>
